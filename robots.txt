@@ -1,0 +1,3 @@
+# Bu sitedeki hiçbir sayfa arama motorlarında ya da yapay zekâ derlemlerinde yer almaz.
+User-agent: *
+Disallow: /
